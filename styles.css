@@ -1,0 +1,254 @@
+/* Tipografía premium */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0d0d0d 0%, #1f1f1f 50%, #3a3a3a 100%);
+  color: white;
+  min-height: 100vh;
+}
+
+/* Animación suave */
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+.app-title {
+  font-size: 42px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.app-subtitle {
+  font-size: 18px;
+  opacity: 0.7;
+  margin-top: 8px;
+}
+
+/* Card estilo Glass */
+.card {
+  margin: 30px auto;
+  width: 92%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 38px 34px 42px 34px;
+  border-radius: 28px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  background: #0084ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.primary-btn:hover {
+  background: #006edc;
+  transform: scale(1.02);
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-header {
+  width: 100%;
+  padding: 18px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  text-align: center;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  z-index: 9999;
+}
+
+.splash-content {
+  text-align: center;
+  animation: fadeIn 1.2s ease-out;
+}
+
+.splash-logo {
+  width: 150px;
+  opacity: 0.85;
+}
+
+.splash-title {
+  color: white;
+  margin-top: 15px;
+  font-size: 35px;
+  font-weight: 600;
+}
+.slide-in {
+  animation: slideIn .35s ease-out;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(25px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+:root {
+  --bg: linear-gradient(135deg, #0d0d0d 0%, #1f1f1f 50%, #3a3a3a 100%);
+  --text-color: white;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: linear-gradient(135deg, #ffffff 0%, #ececec 50%, #d8d8d8 100%);
+    --text-color: #111;
+  }
+
+  body {
+    color: var(--text-color) !important;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.6);
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-color);
+}
+
+.task-form .field {
+  margin-bottom: 12px;
+}
+
+.task-form label {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 4px;
+  opacity: 0.8;
+}
+
+.task-form input,
+.task-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.task-form input::placeholder,
+.task-form textarea::placeholder {
+  opacity: 0.5;
+}
+
+.task-list-card {
+  margin-bottom: 40px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.task-item.done {
+  opacity: 0.6;
+}
+
+.task-item h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.task-item p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-btn {
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.task-btn.toggle {
+  background: #00c853;
+  color: white;
+}
+
+.task-btn.delete {
+  background: #ff1744;
+  color: white;
+}
+
+.empty-text {
+  opacity: 0.7;
+  font-size: 14px;
+}
